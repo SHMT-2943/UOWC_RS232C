@@ -1,0 +1,22 @@
+﻿Part,Value
+,
+C1,1000p
+C2,100p
+C3,330u
+C4,47u
+"D1, D2",1N4148
+I1,TC7S14F
+IC1,74HC123
+"J1,J2, J3",B2B-XH-A
+"JP1, JP2",PINHD-1X1
+Q1,BS170
+"R1, R2",2
+R3,27ｋ
+R4,3.3k
+"R5, R6, R8",10k
+R7,1.8k
+"T1, T2",2sc2120-y
+VR1,10k
+,
+Power LED(Edison),EDEB-3LA1-1 or EDET-3LA1-1
+Holder and Reflector,https://akizukidenshi.com/catalog/g/g106077/
