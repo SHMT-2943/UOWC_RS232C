@@ -315,5 +315,5 @@ Copyright 2026 takao sawa
 
 This hardware design is licensed under the \*\*CERN-OHL-P-2.0\*\*. See the \[LICENSE](./LICENSE) file for details.
 
-Source location: \[URL]
+Source location: \[https://github.com/SHMT-2943/UOWC_RS232C/]
 
