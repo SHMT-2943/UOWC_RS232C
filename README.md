@@ -313,7 +313,7 @@ DC12Vを+5Vおよび-5Vに変圧するDCDC電源基板です．
 
 ### ライセンス
 
-Copyright 2026 takao sawa
+Copyright 2026 SHMT
 
 This hardware design is licensed under the \*\*CERN-OHL-P-2.0\*\*. See the \[LICENSE](./LICENSE) file for details.
 
