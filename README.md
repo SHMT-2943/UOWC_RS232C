@@ -35,7 +35,7 @@ root
 
 │  Readme.md
 
-│  LICENSE.txt
+│  LICENSE
 
 │
 
@@ -145,7 +145,7 @@ root
 
 このファイルです．
 
-* LICENSE.txt
+* LICENSE
 
 ライセンスについての記述です．
 
