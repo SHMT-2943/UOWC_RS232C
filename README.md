@@ -15,6 +15,8 @@
 
 ### 装置性能
 
+|Parameter|Value|
+|-|-|
 |Dimensions|58 mm dia. x 168 mm L|
 |Weight|370 g, -70 g in water|
 |Pressure|rating 100 m|
