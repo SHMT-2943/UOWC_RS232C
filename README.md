@@ -19,7 +19,7 @@
 |-|-|
 |Weight|370 g, -70 g in water|
 |Pressure|rating 100 m|
-|Range at speed|5 m at 1 M bps|
+|Range at speed|5 m at 460 kbps|
 |Directivity|±20 deg.|
 |Power consumption|2 W|
 |Light source|Blue (470 nm) and Green (525 nm) LED|
