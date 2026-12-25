@@ -3,19 +3,20 @@
 ## Underwater optical wireless communication device capable of direct connection to an RS-232C interface
 
 
-
 ### 概要
-#### Summary
 
 これはRS232Cインターフェースに直結できる水中光無線通信装置に関する情報です．
 この装置は入力電圧のHighとLowをLED光の点滅に変換し（On/Offキーイング），PDで受信した光の強弱を電圧のHighとLowに戻します．データバッファーを持っておらず，応答遅延は1µsec程度です．出来る限り有線接続と同じ動作をする事を目指した，近距離用の水中無線機です．およそ5mの距離を480kbpsで通信可能です．
 3Dプリンタとクレジットカードを所有していれば，ここにある情報を用いてこの装置を製作する事が出来ます．費用は1個およそ15万円，2個1対で30万円です（2026年12月）．
+
+### Summary
 
 There is information of an underwater optical wireless communication device that can be connected directly to an RS232C interface here.
 The device converts logic high and low voltage into the flashing of an LED (on/off keying) and converts the intensity of light received by a photodiode (PD) back into logic high and low voltage. It does not utilize a data buffer, resulting in a response latency of approximately 1 µs. Designed for short-range underwater communication, it aims to replicate the operational characteristics of a wired connection as closely as possible. It is capable of data transmission at 480 kbps over a distance of approximately 5 meters.
 If you have access to a 3D printer and a credit card, you can use the information provided here to construct this device. The cost is approximately 1,000 USD per unit, or 2,000 USD for a pair (as of December 2026).
 
 ![Pair of UOWC](PairofUOWC.jpg)
+
 
 ### 装置性能
 
